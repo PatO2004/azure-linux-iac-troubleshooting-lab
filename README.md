@@ -34,7 +34,9 @@ az deployment group create \
   --resource-group rg-iac-lab \
   --template-file main.bicep \
   --parameters sshPublicKey="$(cat ~/.ssh/id_rsa.pub)"
-  ## Architecture & Troubleshooting Lab
+```
+
+## Architecture & Troubleshooting Lab
 
 Deployed an Azure Linux lab (`rg-iac-lab`) with Bicep (VNet, NSG, Public IP, Key Vault, and Ubuntu VM), fixed a `publicIp.properties.ipAddress` output mismatch, and verified drift recovery with `health_check.py`.
 
