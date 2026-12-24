@@ -190,5 +190,5 @@ resource vmKeyVaultRole 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   }
 }
 
-output vmPublicIp string = publicIp.properties.publicIPAddress
+output vmPublicIp string = publicIp.properties.ipAddress
 output keyVaultName string = keyVault.name
